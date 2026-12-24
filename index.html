@@ -4,7 +4,8 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title id="title">나를 소개하는 웹페이지</title>
-   <link rel="stylesheet" href="css/header.css">
+   <link rel="stylesheet" href="css/skills.css">
+   <link rel="stylesheet" href="css/contact.css">
    <link rel="stylesheet" href="css/footer.css">
 </head>
 <body>
@@ -20,23 +21,34 @@
       </section>
 
       <section id="skills" class="skills">
-         <img src="images/python.svg" alt="python">
-         <img src="images/docker.svg" alt="docker">
-         <img src="images/html5.svg" alt="html5">
-         <img src="images/css.svg" alt="css">
-         <img src="images/javascript.svg" alt="javascript">
+         <div class="skills-icons">
+            <img src="images/python.svg" alt="python">
+            <img src="images/docker.svg" alt="docker">
+            <img src="images/html5.svg" alt="html5">
+            <img src="images/css.svg" alt="css">
+            <img src="images/javascript.svg" alt="javascript">
+         </div>
       </section>
 
       <section id="projects" class="projects">
       </section>
 
       <section id="contact" class="contact">
+         <form action="" class="contact-form">
+            <label for="name">이름:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">이메일:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="message">메시지:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit" id="submit-btn">보내기</button>
+         </form>
       </section>
    </main>
    
 
-   <hr>
    <footer>
+      <hr>
       <p>&copy; 2026 배준상
        | <a href="https://github.com/junsang3101">GitHub</a>
        | 3101junsang@gmail.com
