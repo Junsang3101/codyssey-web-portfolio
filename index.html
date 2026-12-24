@@ -4,20 +4,38 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title id="title">나를 소개하는 웹페이지</title>
+   <link rel="stylesheet" href="css/main.css">
+   <link rel="stylesheet" href="css/header.css">
    <link rel="stylesheet" href="css/hero.css">
    <link rel="stylesheet" href="css/about.css">
    <link rel="stylesheet" href="css/skills.css">
    <link rel="stylesheet" href="css/contact.css">
    <link rel="stylesheet" href="css/footer.css">
+
+   <script src="js/header.js" defer></script>
 </head>
 <body>
    <header>
+      <nav class="navbar" id="menu">
+         <button class="menu-toggle" id="menu-toggle">
+            <span>☰</span>
+         </button>
+         <ul id="menu-list" class="menu-list">
+            <li><a href="#hero" class="menu-link">home</a></li>
+            <li><a href="#about" class="menu-link">introduction</a></li>
+            <li><a href="#skills" class="menu-link">skills</a></li>
+            <li><a href="#projects" class="menu-link">projects</a></li>
+            <li><a href="#contact" class="menu-link">contact</a></li>
+         </ul>
+      </nav>
+
    </header>
 
    <main>
       <section id="hero" class="hero">
-         <p>안녕하세요!</p>
-         <p>저는 배준상입니다.</p>
+         <h2>안녕하세요. 저는 배준상입니다.<br>
+            저의 포트폴리오 웹사이트에 오신 것을 환영합니다!
+         </h2>
       </section>
 
       <section id="about" class="about">
