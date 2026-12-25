@@ -6,27 +6,23 @@
    <title id="title">나를 소개하는 웹페이지</title>
    <link rel="stylesheet" href="css/main.css">
    <link rel="stylesheet" href="css/variable.css">
-   <link rel="stylesheet" href="css/header.css">
-   <link rel="stylesheet" href="css/hero.css">
-   <link rel="stylesheet" href="css/about.css">
-   <link rel="stylesheet" href="css/skills.css">
-   <link rel="stylesheet" href="css/contact.css">
-   <link rel="stylesheet" href="css/footer.css">
+   <link rel="stylesheet" href="css/theme.css">
+   <link rel="stylesheet" href="css/section.css">
 
    <script src="js/header.js" defer></script>
 </head>
-<body>
+<body class="bg-base text">
    <header>
-      <nav class="menubar" id="menu">
-         <button class="menu-toggle" id="menu-toggle">
+      <nav class="menubar bg-base-strong" id="menu">
+         <button class="menu-toggle text-strong" id="menu-toggle">
             <span>☰</span>
          </button>
          <ul id="menu-list" class="menu-list">
-            <li><a href="#hero" class="menu-link">home</a></li>
-            <li><a href="#about" class="menu-link">introduction</a></li>
-            <li><a href="#skills" class="menu-link">skills</a></li>
-            <li><a href="#projects" class="menu-link">projects</a></li>
-            <li><a href="#contact" class="menu-link">contact</a></li>
+            <li><a href="#hero" class="menu-link text">home</a></li>
+            <li><a href="#about" class="menu-link text">introduction</a></li>
+            <li><a href="#skills" class="menu-link text">skills</a></li>
+            <li><a href="#projects" class="menu-link text">projects</a></li>
+            <li><a href="#contact" class="menu-link text">contact</a></li>
          </ul>
       </nav>
 
@@ -34,7 +30,7 @@
 
    <main>
       <section id="hero" class="hero">
-         <h2>안녕하세요. 저는 배준상입니다.<br>
+         <h2 class="text-strong">안녕하세요. 저는 배준상입니다.<br>
             저의 포트폴리오 웹사이트에 오신 것을 환영합니다!
          </h2>
       </section>
@@ -57,14 +53,14 @@
       </section>
 
       <section id="contact" class="contact">
-         <form action="" class="contact-form">
+         <form action="" class="contact-form bg-base-strong text-strong">
             <label for="name">이름:</label>
             <input type="text" id="name" name="name" required>
             <label for="email">이메일:</label>
             <input type="email" id="email" name="email" required>
             <label for="message">메시지:</label>
             <textarea id="message" name="message" required></textarea>
-            <button type="submit" id="submit-btn">보내기</button>
+            <button type="submit" id="submit-btn" class="bg-base-reverse text-reverse">보내기</button>
          </form>
       </section>
    </main>

@@ -7,6 +7,6 @@ body {
    margin: 0;
    font-family: Arial, sans-serif;
    font-size: 1rem;
-   color: light-dark(var(--dark), var(--light));
-   background-color: light-dark(var(--light), var(--dark));
+   /* color: light-dark(var(--dark), var(--light));
+   background-color: light-dark(var(--light), var(--dark)); */
 }
