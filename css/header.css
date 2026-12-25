@@ -1,6 +1,7 @@
-.navbar { 
+.menubar { 
   display: flex;
   flex-direction: column;
+  background-color: light-dark(var(--lighter), var(--darker))
 }
 
 .menu-toggle {
@@ -25,6 +26,6 @@
 
 .menu-link {
    text-decoration: none;
-   color: #000000;
+   color: light-dark(var(--dark), var(--light));
    font-weight: bold;
 }
