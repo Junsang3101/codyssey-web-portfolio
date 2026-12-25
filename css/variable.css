@@ -1,7 +1,7 @@
 :root {
    color-scheme: light dark;
-   --light: #a8a6b9;
+   --light: #c5c5c5;
    --lighter: #ffffff;
-   --dark: #3a393f;
-   --darker: #272530;
+   --dark: #464646;
+   --darker: #242424;
 }

@@ -19,39 +19,50 @@
          </button>
          <ul id="menu-list" class="menu-list">
             <li><a href="#hero" class="menu-link text">home</a></li>
-            <li><a href="#about" class="menu-link text">introduction</a></li>
+            <li><a href="#about" class="menu-link text">about</a></li>
             <li><a href="#skills" class="menu-link text">skills</a></li>
             <li><a href="#projects" class="menu-link text">projects</a></li>
             <li><a href="#contact" class="menu-link text">contact</a></li>
          </ul>
       </nav>
-
    </header>
 
    <main>
-      <section id="hero" class="hero">
-         <h2 class="text-strong">안녕하세요. 저는 배준상입니다.<br>
-            저의 포트폴리오 웹사이트에 오신 것을 환영합니다!
-         </h2>
-      </section>
+      <div class="snap-page">
+         <section id="hero" class="hero">
+            <h2 class="text-strong">안녕하세요. 저는 배준상입니다.<br>
+               저의 포트폴리오 웹사이트에 오신 것을 환영합니다!
+            </h2>
+         </section>
+      </div>
+      
+      <!-- <div class="snap-page">
+         <section id="about" class="about">
+         </section>
+      </div> -->
 
-      <section id="about" class="about">
-      </section>
+      <div class="snap-page">
+         <section id="skills" class="skills">
+            <div class="skills-icons">
+               <img src="images/docker.svg" alt="docker">
+               <img src="images/git.svg" alt="git">
+               <img src="images/python.svg" alt="python">
+               <img src="images/html5.svg" alt="html5">
+               <img src="images/css.svg" alt="css">
+               <img src="images/javascript.svg" alt="javascript">
+            </div>
+         </section>
+      </div>
 
-      <section id="skills" class="skills">
-         <div class="skills-icons">
-            <img src="images/docker.svg" alt="docker">
-            <img src="images/git.svg" alt="git">
-            <img src="images/python.svg" alt="python">
-            <img src="images/html5.svg" alt="html5">
-            <img src="images/css.svg" alt="css">
-            <img src="images/javascript.svg" alt="javascript">
-         </div>
-      </section>
+      <!-- <div class="snap-page">
+         <section id="projects" class="projects">
+         </section> 
+      </div>-->
 
-      <section id="projects" class="projects">
-      </section>
 
+   </main>
+   
+   <div class="snap-page">
       <section id="contact" class="contact">
          <form action="" class="contact-form bg-base-strong text-strong">
             <label for="name">이름:</label>
@@ -63,15 +74,13 @@
             <button type="submit" id="submit-btn" class="bg-base-reverse text-reverse">보내기</button>
          </form>
       </section>
-   </main>
-   
-
-   <footer>
-      <hr>
-      <p>&copy; 2026 배준상
-       | <a href="https://github.com/junsang3101">GitHub</a>
-       | 3101junsang@gmail.com
-      </p>
-   </footer>
+      <footer>
+         <hr>
+         <p>&copy; 2026 배준상
+         | <a href="https://github.com/junsang3101">GitHub</a>
+         | 3101junsang@gmail.com
+         </p>
+      </footer>
+   </div>
 </body>
 </html>
