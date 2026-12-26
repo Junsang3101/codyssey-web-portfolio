@@ -1,24 +1,34 @@
 :root {
    color-scheme: light dark;
-   --light: #b6b6b6;
-   --lighter: #cccbcb;
-   --lightest: #ffffff;
-   --dark: #333333;
-   --darker: #222222;
-   --darkest: #1a1a1a;
+
+   --bg: light-dark(#b9b9b9, #1f1f1f);
+   --surface: light-dark(#e4e4e4, #383838);
+   --container: light-dark(#d3d3d3, #424242);
+   --font: light-dark(#4d4d4d, #b6b6b6);
+   --title: light-dark(#000000, #ffffff);
+}
+:root[data-theme="light"] {
+   color-scheme: light;
+}
+:root[data-theme="dark"] {
+   color-scheme: dark;
 }
 
-/* 배경 */
-.bg-base { background-color: light-dark(var(--light), var(--dark)); }
-.bg-base-reverse {  background-color: light-dark(var(--dark), var(--light)); }
-.bg-base-stronger { background-color: light-dark(var(--lighter), var(--darker)); }
-.bg-base-strongest { background-color: light-dark(var(--lightest), var(--darkest)); }
+/* 색칠하는 클래스 */
+.background { background-color: var(--bg); }
+.surface { background-color: var(--surface); }
+.container { background-color: var(--container); }
+.title { color: var(--title) }
+.font { color: var(--font) }
 
-/* 색 */
-.color { color: light-dark(var(--dark), var(--light));}
-.color-stronger { color: light-dark(var(--darker), var(--lighter));}
-.color-strongest { color: light-dark(var(--darkest), var(--lightest));}
-.color-reverse { color: light-dark(var(--light), var(--dark));}
+/* 애니메이션 */
+.hover-bubble {
+   display: inline-block;
+   transition: transform 0.2s ease, filter 0.2s ease;
+}
+.hover-bubble:hover {
+   transform: scale(1.15);
+}
 
 html {
    scroll-snap-type: y mandatory;
@@ -223,7 +233,7 @@ footer > *{
       margin-top: 0.5rem;
       margin-bottom: 0.5rem;
       padding: 0rem;
-      gap: 1.5rem;
+      gap: 7rem;
    }
    .hero-container {
       display: flex;
