@@ -4,85 +4,74 @@
    <meta charset="UTF-8">
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title id="title">나를 소개하는 웹페이지</title>
-   <link rel="stylesheet" href="css/main.css">
-   <link rel="stylesheet" href="css/variable.css">
-   <link rel="stylesheet" href="css/theme.css">
-   <link rel="stylesheet" href="css/section.css">
+   <link rel="stylesheet" href="css/style.css">
 
    <script src="js/header.js" defer></script>
 </head>
-<body class="bg-base text">
+<body class="bg-base-strong color">
    <header>
-      <nav class="menubar bg-base-strong" id="menu">
-         <button class="menu-toggle text-strong" id="menu-toggle">
+      <nav class="menubar bg-base" id="menu">
+         <button class="menu-toggle color-strong" id="menu-toggle">
             <span>☰</span>
          </button>
          <ul id="menu-list" class="menu-list">
-            <li><a href="#hero" class="menu-link text">home</a></li>
-            <li><a href="#about" class="menu-link text">about</a></li>
-            <li><a href="#skills" class="menu-link text">skills</a></li>
-            <li><a href="#projects" class="menu-link text">projects</a></li>
-            <li><a href="#contact" class="menu-link text">contact</a></li>
+            <li><a href="#hero" class="menu-link color">home</a></li>
+            <li><a href="#about" class="menu-link color">about</a></li>
+            <li><a href="#skills" class="menu-link color">skills</a></li>
+            <li><a href="#projects" class="menu-link color">projects</a></li>
+            <li><a href="#contact" class="menu-link color">contact</a></li>
          </ul>
       </nav>
    </header>
 
    <main>
-      <div class="snap-page">
-         <section id="hero" class="hero">
-            <h2 class="text">
-               안녕하세요,<br>
-               개발자 배준상입니다.
-            </h2>
-            <div class="hero-a-container">
-               <a href="#about" class="text">about</a>
-               <a href="#skills" class="text">skills</a>
-               <a href="#projects" class="text">projects</a>
-               <a href="#contact" class="text">contact</a>
-            </div>
-         </section>
-      </div>
+      <section id="hero" class="hero snap-page bg-base">
+         <h2 class="text">
+            안녕하세요,<br>
+            개발자 배준상입니다.
+         </h2>
+         <div class="hero-container">
+            <a href="#about" class="a-btn color bg-base-strong">about</a>
+            <a href="#skills" class="a-btn color bg-base-strong">skills</a>
+            <a href="#projects" class="a-btn color bg-base-strong">projects</a>
+            <a href="#contact" class="a-btn color bg-base-strong">contact</a>
+         </div>
+      </section>
       
-      <div class="snap-page">
-         <section id="about" class="about">
-            <h3 class="section-title">About</h3>
-         </section>
-      </div>
+      <section id="about" class="about snap-page bg-base">
+         <h3 class="section-title">About</h3>
+      </section>
 
-      <div class="snap-page">
-         <section id="skills" class="skills">
-            <h3 class="section-title">Skills</h3>
-            <div class="skills-icons">
-               <img src="images/docker.svg" alt="docker">
-               <img src="images/git.svg" alt="git">
-               <img src="images/python.svg" alt="python">
-               <img src="images/html5.svg" alt="html5">
-               <img src="images/css.svg" alt="css">
-               <img src="images/javascript.svg" alt="javascript">
-            </div>
-         </section>
-      </div>
+      <section id="skills" class="skills snap-page bg-base">
+         <h3 class="section-title">Skills</h3>
+         <div class="skills-icons">
+            <img src="images/docker.svg" alt="docker">
+            <img src="images/git.svg" alt="git">
+            <img src="images/python.svg" alt="python">
+            <img src="images/html5.svg" alt="html5">
+            <img src="images/css.svg" alt="css">
+            <img src="images/javascript.svg" alt="javascript">
+         </div>
+      </section>
 
-      <div class="snap-page">
-         <section id="projects" class="projects">
-            <h3 class="section-title">Projects</h3>
-         </section> 
-      </div>
+      <section id="projects" class="projects snap-page bg-base">
+         <h3 class="section-title">Projects</h3>
+      </section> 
 
 
    </main>
    
-   <div class="snap-page">
+   <div class="snap-page bg-base">
       <section id="contact" class="contact">
          <h3 class="section-title">Contact</h3>
          <form action="" class="contact-form bg-base-strong text-strong">
             <label for="name">이름:</label>
-            <input type="text" id="name" name="name" required>
+            <input type="text" id="name" name="name" class="bg-base" required>
             <label for="email">이메일:</label>
-            <input type="email" id="email" name="email" required>
+            <input type="email" id="email" name="email" class="bg-base" required>
             <label for="message">메시지:</label>
-            <textarea id="message" name="message" required></textarea>
-            <button type="submit" id="submit-btn" class="bg-base-reverse text-reverse">보내기</button>
+            <textarea id="message" name="message" class="bg-base" required></textarea>
+            <button type="submit" id="submit-btn" class="bg-base-reverse color-reverse">보내기</button>
          </form>
       </section>
       <footer>

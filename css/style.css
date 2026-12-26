@@ -1,3 +1,65 @@
+:root {
+   color-scheme: light dark;
+   --light: #c5c5c5;
+   --lighter: #ffffff;
+   --dark: #464646;
+   --darker: #363636;
+}
+
+/* 배경 */
+.bg-base { background-color: light-dark(var(--light), var(--dark)); }
+.bg-base-reverse {  background-color: light-dark(var(--dark), var(--light)); }
+.bg-base-strong { background-color: light-dark(var(--lighter), var(--darker)); }
+
+/* 색 */
+.color { color: light-dark(var(--dark), var(--light));}
+.color-strong { color: light-dark(var(--darker), var(--lighter));}
+.color-reverse { color: light-dark(var(--light), var(--dark));}
+
+html {
+   scroll-snap-type: y mandatory;
+   scroll-behavior: smooth;
+   font-size: 16px;
+}
+
+body {
+   padding: 0;
+   margin: 0;
+   font-family: Arial, sans-serif;
+   font-size: 1rem;
+}
+
+a {
+   text-decoration: none;
+   font-weight: bold;
+}
+
+.a-btn {
+   width: 5rem;
+   height: 2rem;
+   border-color: aqua;
+   border-radius: 1rem;
+   text-align: center;
+   align-content: center;
+}
+
+/* 섹션별 클래스 선택자 */
+/* snap 설정 */
+
+.snap-page {
+   display: flex;
+   flex-direction: column;
+   bottom: 0rem;
+   min-height: 100dvh;
+   scroll-snap-align: start;
+   scroll-snap-stop: stop;
+   justify-content: start;
+
+   /* justify-content: center; */
+   margin-left: 3rem;
+   margin-right: 3rem;
+}
+
 .section-title {
    font-size: 3rem;
    padding-left: 3rem;
@@ -65,17 +127,18 @@
    padding-left: 3rem;
    text-align: start;
 }
-.hero-a-container {
+.hero-container {
    display: flex;
    padding: 3rem;
    justify-content: center;
    gap: 4rem;
 }
-.hero-btn {
-   border-radius: 1rem;
-}
 
 /* skills */
+
+.skill {
+   
+}
 
 .skills-icons {
    display: flex;
@@ -105,7 +168,7 @@
    width: fit-content;
    height: fit-content;
 }
-.contact-form > input[type="text"], .contact-form > input[type="email"], .contact-form > textarea {
+.contact-form > :is(input[type="text"], input[type="email"], textarea) {
    grid-column: 2 / span 2;
    width: 100%;
    padding: 5px;
