@@ -1,18 +1,6 @@
-/* snap 설정 */
-
-.snap-page {
-   display: flex;
-   flex-direction: column;
-   bottom: 0rem;
-   min-height: 100dvh;
-   scroll-snap-align: start;
-   scroll-snap-stop: stop;
-   justify-content: start;
-}
-
-/* section title */
 .section-title {
-   font-size: 2rem;
+   font-size: 3rem;
+   padding-left: 3rem;
 }
 
 /* header */
@@ -46,19 +34,46 @@
    margin: 0;
    gap: 1.5rem;
 }
-.menu-link {
-   text-decoration: none;
-   font-weight: bold;
+@media (min-width: 768px) { 
+   .menubar{
+      position: fixed;
+      top: 0rem;
+      right: 0rem;
+      padding: 0rem;
+
+      flex-direction: row-reverse;
+      border-radius: 0rem;
+      gap: 2rem
+   }
+   .menu-list {
+   display: none;
+   justify-content: center;
+   justify-items: center;
+   flex-direction: row;
+   padding-left: 1.5rem;
+   gap: 1.5rem;
+   }
 }
+
 
 /* hero */
 
 .hero > h2 {
-   font-size: 2.5rem;
-   margin: 0.5rem 0;
+   font-size: 4rem;
+   margin: 0rem 0;
+   padding-top: 3rem;
+   padding-left: 3rem;
    text-align: start;
 }
-
+.hero-a-container {
+   display: flex;
+   padding: 3rem;
+   justify-content: center;
+   gap: 4rem;
+}
+.hero-btn {
+   border-radius: 1rem;
+}
 
 /* skills */
 
@@ -90,7 +105,7 @@
    width: fit-content;
    height: fit-content;
 }
-input[type="text"], input[type="email"], textarea {
+.contact-form > input[type="text"], .contact-form > input[type="email"], .contact-form > textarea {
    grid-column: 2 / span 2;
    width: 100%;
    padding: 5px;

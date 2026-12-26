@@ -1,5 +1,6 @@
 html {
    scroll-snap-type: y mandatory;
+   scroll-behavior: smooth;
    font-size: 16px;
 }
 
@@ -8,4 +9,21 @@ body {
    margin: 0;
    font-family: Arial, sans-serif;
    font-size: 1rem;
+}
+
+a {
+   text-decoration: none;
+   font-weight: bold;
+}
+
+/* snap 설정 */
+
+.snap-page {
+   display: flex;
+   flex-direction: column;
+   bottom: 0rem;
+   min-height: 100dvh;
+   scroll-snap-align: start;
+   /* scroll-snap-stop: stop; */
+   justify-content: start;
 }
