@@ -1,19 +1,23 @@
 :root {
    color-scheme: light dark;
-   --light: #c5c5c5;
-   --lighter: #ffffff;
-   --dark: #464646;
-   --darker: #363636;
+   --light: #b6b6b6;
+   --lighter: #cccbcb;
+   --lightest: #ffffff;
+   --dark: #333333;
+   --darker: #222222;
+   --darkest: #1a1a1a;
 }
 
 /* 배경 */
 .bg-base { background-color: light-dark(var(--light), var(--dark)); }
 .bg-base-reverse {  background-color: light-dark(var(--dark), var(--light)); }
-.bg-base-strong { background-color: light-dark(var(--lighter), var(--darker)); }
+.bg-base-stronger { background-color: light-dark(var(--lighter), var(--darker)); }
+.bg-base-strongest { background-color: light-dark(var(--lightest), var(--darkest)); }
 
 /* 색 */
 .color { color: light-dark(var(--dark), var(--light));}
-.color-strong { color: light-dark(var(--darker), var(--lighter));}
+.color-stronger { color: light-dark(var(--darker), var(--lighter));}
+.color-strongest { color: light-dark(var(--darkest), var(--lightest));}
 .color-reverse { color: light-dark(var(--light), var(--dark));}
 
 html {
@@ -34,10 +38,17 @@ a {
    font-weight: bold;
 }
 
+.card {
+   margin: 1rem 1rem 1rem 1rem;
+   padding: 1rem;
+   width: fit-content;
+   height: fit-content;
+   border-radius: 1.3rem;
+}
+
 .a-btn {
    width: 5rem;
    height: 2rem;
-   border-color: aqua;
    border-radius: 1rem;
    text-align: center;
    align-content: center;
@@ -55,7 +66,6 @@ a {
    scroll-snap-stop: stop;
    justify-content: start;
 
-   /* justify-content: center; */
    margin-left: 3rem;
    margin-right: 3rem;
 }
@@ -79,6 +89,9 @@ a {
    border-radius: 1rem;
    gap: 1rem
 }
+.desktop-menubar {
+   display: none;
+}
 .menu-toggle {
    font-size: 2rem;
    background: none;
@@ -96,65 +109,51 @@ a {
    margin: 0;
    gap: 1.5rem;
 }
-@media (min-width: 768px) { 
-   .menubar{
-      position: fixed;
-      top: 0rem;
-      right: 0rem;
-      padding: 0rem;
-
-      flex-direction: row-reverse;
-      border-radius: 0rem;
-      gap: 2rem
-   }
-   .menu-list {
-   display: none;
-   justify-content: center;
-   justify-items: center;
-   flex-direction: row;
-   padding-left: 1.5rem;
-   gap: 1.5rem;
-   }
+.menu-link {
+   font-size: 1.3rem;
 }
-
 
 /* hero */
 
 .hero > h2 {
    font-size: 4rem;
    margin: 0rem 0;
-   padding-top: 3rem;
-   padding-left: 3rem;
+   padding: 3rem;
    text-align: start;
 }
 .hero-container {
    display: flex;
-   padding: 3rem;
+   flex-direction: column;
+   padding-left: 3rem;
+   padding-right: 3rem;
+   padding-bottom: 3rem;
    justify-content: center;
-   gap: 4rem;
+   gap: 2rem;
+}
+
+/* about */
+
+/* .about-style {
+} */
+.profile_img {
+   width: 10rem;
+   height: 10rem;
 }
 
 /* skills */
 
-.skill {
-   
-}
-
 .skills-icons {
-   display: flex;
-   flex-direction: row;
-   align-items: start;
-   justify-content: start;
-   padding: 20px 0;
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+   justify-items: center;
 }
 .skills-icons > img {
-   width: 7rem;
-   height: 7rem;
+   width: 5rem;
+   height: 5rem;
    padding: 1rem;
 }
 
 /* contact */
-
 .contact-form {
    display: grid;
    grid-template-columns: repeat(2, 1fr);
@@ -188,4 +187,51 @@ a {
 footer > *{
    text-align: center;
    text-decoration: none;
+}
+
+/* 화면 크기에 따른 오버라이딩 */
+@media (min-width: 768px) {
+   .skills-icons {
+      grid-template-columns: repeat(4, 1fr);
+   }
+}
+@media (min-width: 1024px) {
+   html {
+      font-size: 20px;
+   }
+   .hero > h2 {
+      padding-top: 4rem;
+   }
+   .section-title {
+      padding-top: 1rem;
+   }
+   .menubar {
+      display: none;
+   }
+   .desktop-menubar {
+      display: flex;
+      position: fixed;
+      width: 100%;
+      align-items: center;
+   }
+   .desktop-menu-list {
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+      list-style-type: none;
+      width: 100%;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+      padding: 0rem;
+      gap: 1.5rem;
+   }
+   .hero-container {
+      display: flex;
+      flex-direction: row;
+      padding-left: 3rem;
+      padding-right: 3rem;
+      padding-bottom: 3rem;
+      justify-content: center;
+      gap: 5rem;
+   }
 }

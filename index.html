@@ -5,13 +5,12 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title id="title">나를 소개하는 웹페이지</title>
    <link rel="stylesheet" href="css/style.css">
-
-   <script src="js/header.js" defer></script>
+   <script src="js/script.js" defer></script>
 </head>
-<body class="bg-base-strong color">
+<body class="bg-base-strongest color">
    <header>
       <nav class="menubar bg-base" id="menu">
-         <button class="menu-toggle color-strong" id="menu-toggle">
+         <button class="menu-toggle color-stronger" id="menu-toggle">
             <span>☰</span>
          </button>
          <ul id="menu-list" class="menu-list">
@@ -22,31 +21,46 @@
             <li><a href="#contact" class="menu-link color">contact</a></li>
          </ul>
       </nav>
+
+      <nav class="desktop-menubar bg-base" id="desktop-menu">
+         <ul id="desktop-menu-list" class="desktop-menu-list">
+            <li><a href="#hero" class="menu-link color">home</a></li>
+            <li><a href="#about" class="menu-link color">about</a></li>
+            <li><a href="#skills" class="menu-link color">skills</a></li>
+            <li><a href="#projects" class="menu-link color">projects</a></li>
+            <li><a href="#contact" class="menu-link color">contact</a></li>
+         </ul>
+   </nav>
    </header>
 
    <main>
       <section id="hero" class="hero snap-page bg-base">
-         <h2 class="text">
+         <h2 class="text color-stronger">
             안녕하세요,<br>
-            개발자 배준상입니다.
+            개발자<br>
+            배준상입니다.
          </h2>
          <div class="hero-container">
-            <a href="#about" class="a-btn color bg-base-strong">about</a>
-            <a href="#skills" class="a-btn color bg-base-strong">skills</a>
-            <a href="#projects" class="a-btn color bg-base-strong">projects</a>
-            <a href="#contact" class="a-btn color bg-base-strong">contact</a>
+            <a href="#about" class="a-btn color bg-base-stronger">about</a>
+            <a href="#skills" class="a-btn color bg-base-stronger">skills</a>
+            <a href="#projects" class="a-btn color bg-base-stronger">projects</a>
+            <a href="#contact" class="a-btn color bg-base-stronger">contact</a>
          </div>
       </section>
-      
+
       <section id="about" class="about snap-page bg-base">
-         <h3 class="section-title">About</h3>
+         <h3 class="section-title color-stronger">About</h3>
+         <div class="card about-style">
+            <img src="images/profile.svg" alt="profile_img" class="profile_img">
+         </div>
       </section>
 
       <section id="skills" class="skills snap-page bg-base">
-         <h3 class="section-title">Skills</h3>
+         <h3 class="section-title color-stronger">Skills</h3>
          <div class="skills-icons">
             <img src="images/docker.svg" alt="docker">
             <img src="images/git.svg" alt="git">
+            <img src="images/github.svg" alt="github">
             <img src="images/python.svg" alt="python">
             <img src="images/html5.svg" alt="html5">
             <img src="images/css.svg" alt="css">
@@ -55,16 +69,15 @@
       </section>
 
       <section id="projects" class="projects snap-page bg-base">
-         <h3 class="section-title">Projects</h3>
+         <h3 class="section-title color-stronger">Projects</h3>
       </section> 
 
 
    </main>
-   
    <div class="snap-page bg-base">
       <section id="contact" class="contact">
-         <h3 class="section-title">Contact</h3>
-         <form action="" class="contact-form bg-base-strong text-strong">
+         <h3 class="section-title color-stronger">Contact</h3>
+         <form action="" class="contact-form bg-base-strongest text-stronger">
             <label for="name">이름:</label>
             <input type="text" id="name" name="name" class="bg-base" required>
             <label for="email">이메일:</label>
